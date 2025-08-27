@@ -1,0 +1,9 @@
+button, .primary{
+    border: 0px;
+    outline: 0px;
+
+    padding: 0.3rem;
+
+    background-color: var(--primary-color);
+    
+}

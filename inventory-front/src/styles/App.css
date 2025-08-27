@@ -1,0 +1,23 @@
+@import "./constants/colors.css";
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css");
+
+html, body, #root{
+    margin: 0px;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+*{
+    font-family: Pretendard;
+    box-sizing: border-box;
+}
+
+.App{
+    height: inherit;
+    width: inherit;
+
+    background-color: var(--app-bg-color);
+
+    padding: 1rem;
+}

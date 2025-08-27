@@ -1,0 +1,66 @@
+.itemElementContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1rem 1.5rem;
+
+    background-color: var(--item-bg-color);
+    border-radius: 2rem;
+}
+
+.itemElementMainContentContainer{
+    display: flex;
+    flex-direction: row;
+}
+
+.itemElementImageContainer{
+    width: 1rem;
+    height: 1rem;
+}
+
+.itemElementImage{
+    width: max-content;
+    height: max-content;
+}
+
+.itemElementTextContainer{
+    display: flex;
+    flex-direction: column;
+    height: inherit
+}
+
+.itemElementItemAlias{
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.itemElementItemName{
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.itemElementLeftCounter{
+    display: flexbox;
+    height: min-content;
+
+    font-size: 2rem;
+    font-weight: bold;
+
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    color: var(--primary-color);
+}
+
+.itemElementLeftCounterSmalltext{
+    display: inline-flex;
+    font-size: 0.8rem;
+    font-weight: 500;
+
+    height: 100%;
+
+    align-items: flex-end;
+}
